@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<title>Error 8-5-12-16 21-19</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<style>
+:root{--ink:#111;--muted:#7a7a7a;}
+html,body{background:#fff;color:var(--ink);margin:0;padding:0;height:100%;font-family:"Courier New", Courier, monospace;overflow:hidden;}
+.stage{display:grid;place-items:center;height:100%;padding:2rem;text-align:center;position:relative;}
+.stage::before{content:"";position:fixed;inset:0;pointer-events:none;background:repeating-linear-gradient(rgba(0,0,0,0.03) 0px, rgba(0,0,0,0.03) 1px, transparent 2px);animation:vhs 2.8s infinite;mix-blend-mode:multiply;}
+@keyframes vhs{0%,100%{opacity:.15;transform:translateY(0);}50%{opacity:.25;transform:translateY(-0.5px);}}
+.code{font-size:clamp(2.2rem,6vw,5rem);letter-spacing:.05em;font-weight:700;position:relative;display:inline-block;}
+.code::before,.code::after{content:attr(data-code);position:absolute;inset:0;pointer-events:none;}
+.code::before{transform:translateX(-1px);color:rgba(255,0,0,0.2);}
+.code::after{transform:translateX(1px);color:rgba(0,0,255,0.2);}
+.sub{margin-top:.75rem;color:var(--muted);font-size:.95rem;}
+.glitch{animation:glitchIn 420ms ease-out both;}
+@keyframes glitchIn{0%{transform:scale(1.08);opacity:0;}40%{transform:scale(0.995);opacity:1;}60%{transform:scale(1.005);}100%{transform:scale(1);}}
+.tap{position:fixed;inset:0;cursor:pointer;}
+</style>
+</head>
+<body>
+<div class="stage">
+<div class="tap" title="click para volver"></div>
+<div class="glitch">
+<div class="code" data-code="8-5-12-16 21-19">8-5-12-16 21-19</div>
+<div class="sub">Registro no encontrado · Código de incidencia</div>
+<div class="sub">(A1Z26)</div>
+</div>
+</div>
+<script>
+document.querySelector('.tap').addEventListener('click',()=>{window.location.href="index.html";});
+</script>
+</body>
+</html>
